@@ -1,0 +1,67 @@
+job_id,job_title,salary_year_avg,date_time,name,skills
+552322,Associate Director- Data Insights," $255,830 ",6/18/2023 16:03,AT&T,sql
+552322,Associate Director- Data Insights," $255,830 ",6/18/2023 16:03,AT&T,python
+552322,Associate Director- Data Insights," $255,830 ",6/18/2023 16:03,AT&T,r
+552322,Associate Director- Data Insights," $255,830 ",6/18/2023 16:03,AT&T,azure
+552322,Associate Director- Data Insights," $255,830 ",6/18/2023 16:03,AT&T,databricks
+552322,Associate Director- Data Insights," $255,830 ",6/18/2023 16:03,AT&T,aws
+552322,Associate Director- Data Insights," $255,830 ",6/18/2023 16:03,AT&T,pandas
+552322,Associate Director- Data Insights," $255,830 ",6/18/2023 16:03,AT&T,pyspark
+552322,Associate Director- Data Insights," $255,830 ",6/18/2023 16:03,AT&T,jupyter
+552322,Associate Director- Data Insights," $255,830 ",6/18/2023 16:03,AT&T,excel
+552322,Associate Director- Data Insights," $255,830 ",6/18/2023 16:03,AT&T,tableau
+552322,Associate Director- Data Insights," $255,830 ",6/18/2023 16:03,AT&T,power bi
+552322,Associate Director- Data Insights," $255,830 ",6/18/2023 16:03,AT&T,powerpoint
+99305,"Data Analyst, Marketing"," $232,423 ",12/5/2023 20:00,Pinterest Job Advertisements,sql
+99305,"Data Analyst, Marketing"," $232,423 ",12/5/2023 20:00,Pinterest Job Advertisements,python
+99305,"Data Analyst, Marketing"," $232,423 ",12/5/2023 20:00,Pinterest Job Advertisements,r
+99305,"Data Analyst, Marketing"," $232,423 ",12/5/2023 20:00,Pinterest Job Advertisements,hadoop
+99305,"Data Analyst, Marketing"," $232,423 ",12/5/2023 20:00,Pinterest Job Advertisements,tableau
+1021647,Data Analyst (Hybrid/Remote)," $217,000 ",1/17/2023 0:17,Uclahealthcareers,sql
+1021647,Data Analyst (Hybrid/Remote)," $217,000 ",1/17/2023 0:17,Uclahealthcareers,crystal
+1021647,Data Analyst (Hybrid/Remote)," $217,000 ",1/17/2023 0:17,Uclahealthcareers,oracle
+1021647,Data Analyst (Hybrid/Remote)," $217,000 ",1/17/2023 0:17,Uclahealthcareers,tableau
+1021647,Data Analyst (Hybrid/Remote)," $217,000 ",1/17/2023 0:17,Uclahealthcareers,flow
+168310,Principal Data Analyst (Remote)," $205,000 ",8/9/2023 11:00,SmartAsset,sql
+168310,Principal Data Analyst (Remote)," $205,000 ",8/9/2023 11:00,SmartAsset,python
+168310,Principal Data Analyst (Remote)," $205,000 ",8/9/2023 11:00,SmartAsset,go
+168310,Principal Data Analyst (Remote)," $205,000 ",8/9/2023 11:00,SmartAsset,snowflake
+168310,Principal Data Analyst (Remote)," $205,000 ",8/9/2023 11:00,SmartAsset,pandas
+168310,Principal Data Analyst (Remote)," $205,000 ",8/9/2023 11:00,SmartAsset,numpy
+168310,Principal Data Analyst (Remote)," $205,000 ",8/9/2023 11:00,SmartAsset,excel
+168310,Principal Data Analyst (Remote)," $205,000 ",8/9/2023 11:00,SmartAsset,tableau
+168310,Principal Data Analyst (Remote)," $205,000 ",8/9/2023 11:00,SmartAsset,gitlab
+731368,"Director, Data Analyst - HYBRID"," $189,309 ",12/7/2023 15:00,Inclusively,sql
+731368,"Director, Data Analyst - HYBRID"," $189,309 ",12/7/2023 15:00,Inclusively,python
+731368,"Director, Data Analyst - HYBRID"," $189,309 ",12/7/2023 15:00,Inclusively,azure
+731368,"Director, Data Analyst - HYBRID"," $189,309 ",12/7/2023 15:00,Inclusively,aws
+731368,"Director, Data Analyst - HYBRID"," $189,309 ",12/7/2023 15:00,Inclusively,oracle
+731368,"Director, Data Analyst - HYBRID"," $189,309 ",12/7/2023 15:00,Inclusively,snowflake
+731368,"Director, Data Analyst - HYBRID"," $189,309 ",12/7/2023 15:00,Inclusively,tableau
+731368,"Director, Data Analyst - HYBRID"," $189,309 ",12/7/2023 15:00,Inclusively,power bi
+731368,"Director, Data Analyst - HYBRID"," $189,309 ",12/7/2023 15:00,Inclusively,sap
+731368,"Director, Data Analyst - HYBRID"," $189,309 ",12/7/2023 15:00,Inclusively,jenkins
+731368,"Director, Data Analyst - HYBRID"," $189,309 ",12/7/2023 15:00,Inclusively,bitbucket
+731368,"Director, Data Analyst - HYBRID"," $189,309 ",12/7/2023 15:00,Inclusively,atlassian
+731368,"Director, Data Analyst - HYBRID"," $189,309 ",12/7/2023 15:00,Inclusively,jira
+731368,"Director, Data Analyst - HYBRID"," $189,309 ",12/7/2023 15:00,Inclusively,confluence
+310660,"Principal Data Analyst, AV Performance Analysis"," $189,000 ",1/5/2023 0:00,Motional,sql
+310660,"Principal Data Analyst, AV Performance Analysis"," $189,000 ",1/5/2023 0:00,Motional,python
+310660,"Principal Data Analyst, AV Performance Analysis"," $189,000 ",1/5/2023 0:00,Motional,r
+310660,"Principal Data Analyst, AV Performance Analysis"," $189,000 ",1/5/2023 0:00,Motional,git
+310660,"Principal Data Analyst, AV Performance Analysis"," $189,000 ",1/5/2023 0:00,Motional,bitbucket
+310660,"Principal Data Analyst, AV Performance Analysis"," $189,000 ",1/5/2023 0:00,Motional,atlassian
+310660,"Principal Data Analyst, AV Performance Analysis"," $189,000 ",1/5/2023 0:00,Motional,jira
+310660,"Principal Data Analyst, AV Performance Analysis"," $189,000 ",1/5/2023 0:00,Motional,confluence
+1749593,Principal Data Analyst," $186,000 ",7/11/2023 16:00,SmartAsset,sql
+1749593,Principal Data Analyst," $186,000 ",7/11/2023 16:00,SmartAsset,python
+1749593,Principal Data Analyst," $186,000 ",7/11/2023 16:00,SmartAsset,go
+1749593,Principal Data Analyst," $186,000 ",7/11/2023 16:00,SmartAsset,snowflake
+1749593,Principal Data Analyst," $186,000 ",7/11/2023 16:00,SmartAsset,pandas
+1749593,Principal Data Analyst," $186,000 ",7/11/2023 16:00,SmartAsset,numpy
+1749593,Principal Data Analyst," $186,000 ",7/11/2023 16:00,SmartAsset,excel
+1749593,Principal Data Analyst," $186,000 ",7/11/2023 16:00,SmartAsset,tableau
+1749593,Principal Data Analyst," $186,000 ",7/11/2023 16:00,SmartAsset,gitlab
+387860,ERM Data Analyst," $184,000 ",6/9/2023 8:01,Get It Recruit - Information Technology,sql
+387860,ERM Data Analyst," $184,000 ",6/9/2023 8:01,Get It Recruit - Information Technology,python
+387860,ERM Data Analyst," $184,000 ",6/9/2023 8:01,Get It Recruit - Information Technology,r
